@@ -45,9 +45,9 @@ there's no gallery, no scrolling, the e-paper just shows your last shot and it s
 ![Enclosure Model](./assets/final-enclosure.png)
 
 ## CAD Model
-Hardware design files in [`hardware/`](./hardware/)
+Downloadable CAD exports (STEP and STL) are available in [`hardware/cad/`](./hardware/cad/).
 
-**Complete CAD model is available on [ONSHAPE](https://cad.onshape.com/documents/ab0129b0ffcb553a41fd978a/w/1af2f7c9bc0d2e8a4e4feb4b/e/cccda6b71561c05696152eb3?renderMode=0&uiState=6a9196cf4e41288969f92849)**
+**Complete editable CAD model:** [Onshape](https://cad.onshape.com/documents/ab0129b0ffcb553a41fd978a/w/1af2f7c9bc0d2e8a4e4feb4b/e/cccda6b71561c05696152eb3?renderMode=0)
 
 ## Firmware
 basic firmware is in the [`firmware/`](./firmware) folder. shutter takes a photo, dithers it to 6 colors and shows it on the e-paper. the other 3 buttons play music.
@@ -114,6 +114,12 @@ this means:
 2. photo capture: this ~760mA is just a few seconds spike per shot, so the overall battery life is still around or just slight (~30 mins) less than 10.3 hrs
 
 NOTE: the power usage of each component are estimates from various sources, will swap in real multimeter readings once built.
+
+## License
+
+Firmware is licensed under the [MIT License](./LICENSE)
+
+Hardware is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](./hardware/LICENSE), this covers the CAD files and other hardware design files in `hardware/`
 
 ## Credits
 not a clone of [reFrame](https://github.com/kaloyaan/reframe), though that's what got me thinking about this
